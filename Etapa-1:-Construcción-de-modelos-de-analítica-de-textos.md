@@ -17,6 +17,6 @@ analítica alineadas con los objetivos de organizaciones en un contexto de aplic
 
 # 4. Resultados obtenidos:
 
-# 5. Mapa de actores relacionado con el producto de datos creado:
+# 5. Mapa de actores relacionados con el producto de datos creado:
 
 # 6. Trabajo en equipo:
