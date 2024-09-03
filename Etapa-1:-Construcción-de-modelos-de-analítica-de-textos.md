@@ -6,7 +6,7 @@ analítica alineadas con los objetivos de organizaciones en un contexto de aplic
 | Aspecto | Descripcion           |
 | ------------- |:-------------:|
 | Oportunidad/problema negocio | El UNFPA necesita un método para analizar automáticamente grandes volúmenes de opiniones ciudadanas y relacionarlas con los Objetivos de Desarrollo Sostenible (ODS) 3, 4 y 5, reduciendo así la necesidad de análisis manual por expertos. |
-| Objetivos y criterios de exito desde el punto de vista del negocio ||
+| Objetivos y criterios de exito desde el punto de vista del negocio | - Desarrollar un modelo analítico que clasifique automáticamente las opiniones ciudadanas según su relación con los ODS 3, 4 y 5.<br>- Lograr una precisión de clasificación superior al 80%.<br>- Identificar palabras clave que indiquen la relación entre las opiniones y los ODS.<br> |
 | Organizacion y rol dentro de ella que se beneficia con la oportunidad definida ||
 | Impacto que puede tener en Colombia este proyecto | |
 | Categoria de analisis, tarea de aprendizaje, tecnicas y algoritmos propuestos | |
