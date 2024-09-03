@@ -3,4 +3,10 @@ analítica alineadas con los objetivos de organizaciones en un contexto de aplic
 
 # 1. Entendimiento del negocio y enfoque analítico
 
-Oportunidad/problema negocio | qwe
+| Aspecto | Descripcion           |
+| ------------- |:-------------:|
+| Oportunidad/problema negocio ||
+| Objetivos y criterios de exito desde el punto de vista del negocio ||
+| Organizacion y rol dentro de ella que se beneficia con la oportunidad definida ||
+| Impacto que puede tener en Colombia este proyecto | |
+| Categoria de analisis, tarea de aprendizaje, tecnicas y algoritmos propuestos | |
