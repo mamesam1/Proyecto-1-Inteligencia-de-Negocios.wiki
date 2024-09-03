@@ -14,3 +14,5 @@ ciudadanos con los ODS 3, 4 y 5. A nivel de la solución a plantear deben aplica
 metodología de desarrollo de aplicaciones analíticas para crear un modelo analítico que sea
 utilizado y reentrenado por medio de una aplicación web o móvil a partir de un conjunto de
 opiniones que contienen texto en lenguaje natural.
+
+* [Etapa 1](https://github.com/mamesam1/Proyecto-1-Inteligencia-de-Negocios/wiki/Etapa-1:-Construcci%C3%B3n-de-modelos-de-anal%C3%ADtica-de-textos)
