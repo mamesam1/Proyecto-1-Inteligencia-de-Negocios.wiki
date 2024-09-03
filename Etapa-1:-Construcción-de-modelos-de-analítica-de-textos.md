@@ -1,7 +1,7 @@
 Objetivo: Aplicar la metodología de analítica de textos para la construcción de soluciones de
 analítica alineadas con los objetivos de organizaciones en un contexto de aplicación.
 
-# 1. Entendimiento del negocio y enfoque analítico
+# 1. Entendimiento del negocio y enfoque analítico:
 
 | Aspecto | Descripcion           |
 | ------------- |:-------------:|
@@ -10,3 +10,13 @@ analítica alineadas con los objetivos de organizaciones en un contexto de aplic
 | Organizacion y rol dentro de ella que se beneficia con la oportunidad definida ||
 | Impacto que puede tener en Colombia este proyecto | |
 | Categoria de analisis, tarea de aprendizaje, tecnicas y algoritmos propuestos | |
+
+# 2. Entendimiento y preparacion de los datos:
+
+# 3. Modelado y evaluacion. Aplicacion de algoritmos:
+
+# 4. Resultados obtenidos:
+
+# 5. Mapa de actores relacionado con el producto de datos creado:
+
+# 6. Trabajo en equipo:
