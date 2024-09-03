@@ -8,3 +8,4 @@ grupo debe trabajar con opiniones que representan la voz de los habitantes local
 identificar las problemáticas de su entorno en términos de los ODS 3,4 y 5. En esa tarea se
 requiere construir un modelo analítico que permita relacionar de forma automática nuevas
 opiniones, al igual que analizar las palabras que llevan a relacionar una opinión con un ODS.
+
