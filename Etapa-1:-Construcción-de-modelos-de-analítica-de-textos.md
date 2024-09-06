@@ -15,7 +15,7 @@ analítica alineadas con los objetivos de organizaciones en un contexto de aplic
 | Objetivos y criterios de exito desde el punto de vista del negocio | - Desarrollar un modelo analítico que clasifique automáticamente las opiniones ciudadanas según su relación con los ODS 3, 4 y 5.<br>- Lograr una precisión de clasificación superior al 80%.<br>- Identificar palabras clave que indiquen la relación entre las opiniones y los ODS.<br> |
 | Organizacion y rol dentro de ella que se beneficia con la oportunidad definida | - Organización: Fondo de Poblaciones de las Naciones Unidas (UNFPA)<br>- Roles beneficiados: Analistas de datos, Responsables de políticas públicas, Coordinadores de programas de desarrollo |
 | Impacto que puede tener en Colombia este proyecto | - Mejora en la eficiencia del análisis de opiniones ciudadanas.<br>- Identificación más rápida y precisa de problemas relacionados con los ODS 3, 4 y 5.<br>- Diseño de políticas y programas más efectivos basados en las necesidades expresadas por los ciudadanos.<br>- Mayor participación ciudadana en temas de desarrollo sostenible. |
-| Categoria de analisis, tarea de aprendizaje, tecnicas y algoritmos propuestos | - Categoría de análisis: Predictivo<br>- Tipo de aprendizaje: Supervisado<br>- Tarea de aprendizaje: Clasificación multiclase |
+| Categoria de analisis, tarea de aprendizaje, tecnicas y algoritmos propuestos | - Categoría de análisis: Predictivo<br>- Tipo de aprendizaje: Supervisado<br>- Tarea de aprendizaje: Clasificación multiclase con variable objetivo categórica (discreta) |
 
 # 2. Entendimiento y preparacion de los datos:
 
