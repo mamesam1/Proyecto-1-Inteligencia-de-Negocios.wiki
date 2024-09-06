@@ -1,3 +1,9 @@
+Construcción de modelos de analítica de textos, donde el rol principal es el de un
+científico de datos. El trabajo se centra en la construcción de modelos analíticos sin dejar de
+lado el entendimiento del negocio, los datos y por supuesto la evaluación y utilidad de los
+resultados obtenidos con el modelo seleccionado. Fecha máxima de entrega 7 de
+septiembre 20:00
+
 Objetivo: Aplicar la metodología de analítica de textos para la construcción de soluciones de
 analítica alineadas con los objetivos de organizaciones en un contexto de aplicación.
 
