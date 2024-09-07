@@ -21,6 +21,9 @@ analítica alineadas con los objetivos de organizaciones en un contexto de aplic
 Los archivos entregados por la organizacion fueron ODScat_345.xlsx, el cual contiene todos los datos de entrenamiento y esta compuesto por una columna de **Textos_espanol**, que contiene un mensaje de texto, y otra columna de **sdg**, que contiene el objetivo de desarrollo sostenible asociado. Este archivo se va a dividir en dos secciones de entrenamiento y validacion, para poder desarrollar los modelos planteados y seleccionar el mejor. 
 
 Tambien contamos con el archivo TestODScat_345.xlsx, que contiene todos los mensajes de texto que la organizacion quiere clasificar con el modelo desarrollado. 
+
+La limpieza llevada a cabo para los datos de entrenamiento incluye:
+* Tokenizacion: 
 # 3. Modelado y evaluacion. Aplicacion de algoritmos:
 
 # 4. Resultados obtenidos:
