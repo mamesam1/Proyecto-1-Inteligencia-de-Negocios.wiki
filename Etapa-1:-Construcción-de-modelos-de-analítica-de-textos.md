@@ -29,14 +29,21 @@ La limpieza llevada a cabo para los datos de entrenamiento incluye:
 * Normalizacion: haciendo uso del *stemmer* se eliminaron prefijos y sufijos de todas las palabras, y gracias al *lemmatizer* se transformaron todos los verbos a su raiz en infinitivo.
 
 Finalmente, antes de pasar a la etapa de modelado, se hizo un analisis de calidad de los datos y se obtuvieron las siguientes observaciones:
-* Completitud: No existen filas con valores vacios, ni de mensaje ni de ods respectivo.
+* Completitud: No existen filas con valores vacios, ni para mensaje ni como para ods respectivo.
 * Duplicidad: No existen filas duplicadas.
 * Consistencia: Dado que solo contamos con dos columnas (mensaje y ods respectivo) asumimos que las etiquetas estan bien puestas y por lo tanto son consistentes.
 * Validez: Todas las columnas son relevantes para los objetivos del negocio.
 
 Teniendo en cuenta estas consideraciones, se prosiguio a la etapa de modelado.
 # 3. Modelado y evaluacion. Aplicacion de algoritmos:
+El desarrollo de esta etapa se puede visualizar a detalle en el notebook adjunto. Sin embargo, a continuacion se describe de forma general cuales fueron los pasos del proceso de decision de los algoritmos, y los ajustes realizados a los parametros de entrada para finalmente obtener el modelo optimo que tiene mejores estadisticas de salida.
+ 
+## 3.1. Arbol de decision:
 
+
+## 3.2. K-Nearest Neighbors:
+## 3.3. Ada Boost Classifier:
+ 
 # 4. Resultados obtenidos:
 
 # 5. Mapa de actores relacionados con el producto de datos creado:
