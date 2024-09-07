@@ -39,6 +39,15 @@ Teniendo en cuenta estas consideraciones, se prosiguio a la etapa de modelado.
 El desarrollo de esta etapa se puede visualizar a detalle en el notebook adjunto. Sin embargo, a continuacion se describe de forma general cuales fueron los pasos del proceso de decision de los algoritmos, y los ajustes realizados a los parametros de entrada para finalmente obtener el modelo optimo que tiene mejores estadisticas de salida.
  
 ## 3.1. Arbol de decision:
+1. Se realizo un primer modelo del arbol con el criterio de pureza del coeficiente de gini, una profundidad maxima de 4, y con **todas las palabras del dataframe**. Se obtuvieron los siguiente resultados.
+![image](https://github.com/user-attachments/assets/bcea1c25-cdde-4377-9bc5-1185cc2d546b)
+![image](https://github.com/user-attachments/assets/84402998-3638-4dcd-8355-514c4d114b4a)
+Gracias a este primer modelo fue posible determinar cuales son las palabras mas significativas, es decir, las variables que mayor peso tienen sobre el proceso de decision dentro del arbol. Se encontraron las siguientes palabras, organizadas de mayor a menor segun el valor de importancia:
+![image](https://github.com/user-attachments/assets/a933387f-9fde-41c6-8b77-218ca434b194)
+
+2. Despues de realizar los respectivos ajustes a los diferentes parametros de entrada del modelo, con una profundidad maxima de 25 y teniendo en cuenta **solamente las palabras mas significativas**, se obtuvieron los siguientes resultados:
+![image](https://github.com/user-attachments/assets/57b120ba-cb69-4ba1-8d15-ef6cf2cdca8a)
+![image](https://github.com/user-attachments/assets/fe4133e1-866a-4346-b328-2a8322a54c33)
 
 
 ## 3.2. K-Nearest Neighbors:
