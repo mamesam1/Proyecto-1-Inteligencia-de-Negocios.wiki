@@ -23,7 +23,18 @@ Los archivos entregados por la organizacion fueron ODScat_345.xlsx, el cual cont
 Tambien contamos con el archivo TestODScat_345.xlsx, que contiene todos los mensajes de texto que la organizacion quiere clasificar con el modelo desarrollado. 
 
 La limpieza llevada a cabo para los datos de entrenamiento incluye:
-* Tokenizacion: 
+* Tokenizacion: se aplico una eliminacion de contracciones del idioma, y un proceso de tokenizacion para transformar el string completo del mensaje a una lista de strings separados que contiene todas las palabras individuales del mensaje.
+* Eliminacion de nulos y vacios: Se eliminaron todas las filas que contuvieran una lista de palabras vacia, es decir, que no tuvieran mensaje.
+* Preprocesamiento: se realizo un preprocesamiento de los datos que incluyo la eliminacion de palabras no-ASCII, eliminacion de signos de puntuacion y transformacion de todas las letras a minuscula. 
+* Normalizacion: haciendo uso del *stemmer* se eliminaron prefijos y sufijos de todas las palabras, y gracias al *lemmatizer* se transformaron todos los verbos a su raiz en infinitivo.
+
+Finalmente, antes de pasar a la etapa de modelado, se hizo un analisis de calidad de los datos y se obtuvieron las siguientes observaciones:
+* Completitud: No existen filas con valores vacios, ni de mensaje ni de ods respectivo.
+* Duplicidad: No existen filas duplicadas.
+* Consistencia: Dado que solo contamos con dos columnas (mensaje y ods respectivo) asumimos que las etiquetas estan bien puestas y por lo tanto son consistentes.
+* Validez: Todas las columnas son relevantes para los objetivos del negocio.
+
+Teniendo en cuenta estas consideraciones, se prosiguio a la etapa de modelado.
 # 3. Modelado y evaluacion. Aplicacion de algoritmos:
 
 # 4. Resultados obtenidos:
