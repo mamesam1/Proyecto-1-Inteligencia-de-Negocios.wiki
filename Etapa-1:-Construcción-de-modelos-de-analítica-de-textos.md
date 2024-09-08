@@ -80,7 +80,7 @@ Se obtuvieron dos resultados importantes despues del desarrollo de la etapa ante
 2. En segundo lugar, si bien los demas modelos no fueron seleccionados, despues de haber realizado los ajustes de los hiperparametros de todas maneras se obtuvieron resultados bastante buenos, y por eso mismo no deben ser descartados. Ademas, el modelo del arbol de clasificacion nos permitio obtener un hallazgo muy significativo para el negocio, que fue determinar las palabras mas importantes. 
 ![image](https://github.com/user-attachments/assets/720a4fe5-a5ca-4a6a-a9f7-d4fd15fe77f5)
 
-Se obtuvieron 13 palabras mas significativas, de entre mas de 16.000. Esto es sin lugar a dudas un aporte muy valioso que se pudo obtener gracias al algoritmo de Arbol de Decision.
+Se obtuvieron 13 palabras mas significativas, de entre mas de 16.000. Esto es sin lugar a dudas un aporte muy valioso que se pudo obtener gracias al algoritmo de Arbol de Decision. Esta informacion es bastante util para el negocio porque a traves de la implementacion de otros algoritmos y programas se puede llegar a filtrar los mensajes a traves de estas 13 palabras, y de esta manera poder clasificar de una manera mas efectiva cada mensaje a su ODS respectivo. 
 
 # 5. Mapa de actores relacionados con el producto de datos creado:
 
