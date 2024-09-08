@@ -34,6 +34,9 @@ Finalmente, antes de pasar a la etapa de modelado, se hizo un analisis de calida
 * Consistencia: Dado que solo contamos con dos columnas (mensaje y ods respectivo) asumimos que las etiquetas estan bien puestas y por lo tanto son consistentes.
 * Validez: Todas las columnas son relevantes para los objetivos del negocio.
 
+
+Finalmente, es importante aclarar que se realizo una vectorizacion del mensaje, es decir, se pasaron todos los mensajes a una matriz binaria, en la que cada celda representa con 1 si se encuentra la palabra en el mensaje, y 0 si no se encuentra. Esta matriz posteriormente se paso al dataframe creando una nueva columna para cada palabra. En total se crearon mas de 16000 columnas nuevas. Sin esta representacion del mensaje no es posible obtener buenos resultados con el entrenamiento de los algoritmos. 
+
 Teniendo en cuenta estas consideraciones, se prosiguio a la etapa de modelado.
 # 3. Modelado y evaluacion. Aplicacion de algoritmos:
 El desarrollo de esta etapa se puede visualizar a detalle en el notebook adjunto. Sin embargo, a continuacion se describe de forma general cuales fueron los pasos del proceso de decision de los algoritmos, y los ajustes realizados a los parametros de entrada para finalmente obtener el modelo optimo que tiene mejores estadisticas de salida.
@@ -49,11 +52,35 @@ Gracias a este primer modelo fue posible determinar cuales son las palabras mas 
 ![image](https://github.com/user-attachments/assets/57b120ba-cb69-4ba1-8d15-ef6cf2cdca8a)
 ![image](https://github.com/user-attachments/assets/fe4133e1-866a-4346-b328-2a8322a54c33)
 
-
 ## 3.2. K-Nearest Neighbors:
+1. Se realizo un primer modelamiento con el parametro n_neighbors=3. Y se obtuvieron los siguientes resultados:
+![image](https://github.com/user-attachments/assets/5a7c5ca4-f53d-4e39-a306-2aeff1a8be52)
+![image](https://github.com/user-attachments/assets/d1a2a87e-88ba-4eea-8626-cb97e525c86f)
+2. Se realizo un calculo de los hiperparametros del algoritmo siguiendo el proceso descrito en los notebooks del curso. Se obtuvieron los siguientes valores optimos para los parametros:
+* Best p: 1
+* Best n_neighbors: 9
+Finalmente se realizo una ejecucion del KNN final con estos valores, y con las variables mas significativas otorgadas por el arbol de decision, y se obtuvieron los siguientes resultados:
+![image](https://github.com/user-attachments/assets/96e42c91-afcc-4853-8b2c-c2b1fa0c282a)
+![image](https://github.com/user-attachments/assets/b50e40dd-2e8e-4293-bc19-74c7537421f3)
 ## 3.3. Ada Boost Classifier:
- 
+1.Para la primera ejecucion del modelo, se utilizaron todas las variables del dataframe, no solamente las mas significativas. Y se obtuvo un resultado superior al de todos los demas algoritmos. Los parametros del modelo fueron los siguientes:
+* n_estimators = 100
+* algorithm = "SAMME"
+![image](https://github.com/user-attachments/assets/8922e945-b86e-420b-8ada-e0c3cef26741)
+![image](https://github.com/user-attachments/assets/19284844-7c89-4a06-8fe8-43a787f07efe)
+2. Se realizaron varias instancias del modelo con parametros entre 1 y 200, y se comprobo que el valor mas acertado es el de 100. Del mismo modo, se realizo una ejecucion con las columnas mas significativas otorgadas por el modelo de arbol de decision, sin embargo, no se obtuvo un mejor resultado.
+![image](https://github.com/user-attachments/assets/62f99a27-65b4-4ab4-b25b-92ba7baa969c)
+![image](https://github.com/user-attachments/assets/a0ffda18-6cd8-4987-8f29-d10a7d10b299)
+
 # 4. Resultados obtenidos:
+Se obtuvieron dos resultados importantes despues del desarrollo de la etapa anterior. 
+1. En primer lugar, el modelo que sin lugar a dudas tuvo un mejor resultado de ejecucion, fue el del algoritmo AdaBoostClassifier con parametros de entrada **n_estimators=100** y teniendo en cuenta **TODAS las palabras de entrada**. 
+![image](https://github.com/user-attachments/assets/8d789d67-ac86-4bb2-ba41-c7a5354bfc10)
+
+2. En segundo lugar, si bien los demas modelos no fueron seleccionados, despues de haber realizado los ajustes de los hiperparametros de todas maneras se obtuvieron resultados bastante buenos, y por eso mismo no deben ser descartados. Ademas, el modelo del arbol de clasificacion nos permitio obtener un hallazgo muy significativo para el negocio, que fue determinar las palabras mas importantes. 
+![image](https://github.com/user-attachments/assets/720a4fe5-a5ca-4a6a-a9f7-d4fd15fe77f5)
+
+Se obtuvieron 13 palabras mas significativas, de entre mas de 16.000. Esto es sin lugar a dudas un aporte muy valioso que se pudo obtener gracias al algoritmo de Arbol de Decision.
 
 # 5. Mapa de actores relacionados con el producto de datos creado:
 
