@@ -73,6 +73,9 @@ Finalmente se realizo una ejecucion del KNN final con estos valores, y con las v
 ![image](https://github.com/user-attachments/assets/a0ffda18-6cd8-4987-8f29-d10a7d10b299)
 
 # 4. Resultados obtenidos:
+Video:
+
+
 Se obtuvieron dos resultados importantes despues del desarrollo de la etapa anterior. 
 1. En primer lugar, el modelo que sin lugar a dudas tuvo un mejor resultado de ejecucion, fue el del algoritmo AdaBoostClassifier con parametros de entrada **n_estimators=100** y teniendo en cuenta **TODAS las palabras de entrada**. 
 ![image](https://github.com/user-attachments/assets/8d789d67-ac86-4bb2-ba41-c7a5354bfc10)
