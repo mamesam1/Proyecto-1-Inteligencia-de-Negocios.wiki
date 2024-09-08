@@ -84,5 +84,9 @@ Se obtuvieron dos resultados importantes despues del desarrollo de la etapa ante
 Se obtuvieron 13 palabras mas significativas, de entre mas de 16.000. Esto es sin lugar a dudas un aporte muy valioso que se pudo obtener gracias al algoritmo de Arbol de Decision. Esta informacion es bastante util para el negocio porque a traves de la implementacion de otros algoritmos y programas se puede llegar a filtrar los mensajes a traves de estas 13 palabras, y de esta manera poder clasificar de una manera mas efectiva cada mensaje a su ODS respectivo. 
 
 # 5. Mapa de actores relacionados con el producto de datos creado:
-
+En este caso la organizacion serian las Naciones Unidas, y el modelo seria el establecido para el proyecto: recolectar mensajes de una comunidad o un grupo de stakeholders, y asociarlos a su ODS respectivo para poder concentrar mejor los esfuerzos de la organizacion.
+| Rol dentro de la empresa | Tipo de actor           | Beneficio | Riesgo |
+| ------------- |:-------------:|:-------------:|:-------------:|
+| Comite central de las Naciones Unidas| Proveedor | Gracias a los hallazgos de los modelos, es posible concentrar los esfuerzos y los recursos de la organizacion de mejor manera. De tal modo que se genere un ahorro en los recursos economicos y materiales que la organizacion destina al cumplimiento de los ODS dentro de la comunidad objetivo. | El modelo escogido de AdaBoostClassifier no llego a obtener resultados precisos en el 100% de los casos, por lo que existe un muy pequeño riesgo de que el ODS no este correctamente asociado al mensaje. |
+|Comunidad de personas|Beneficiado|Gracias a los hallazgos de los modelos, es muy probable que la comunidad pueda resolver sus necesidades asociadas al Objetivo de desarrollo sostenible. Permitiendo en un marco de tiempo muy eficaz poder sentir una mejoria en sus condiciones de vida. | El riesgo, como se menciono anteriormente, es que el modelo no fue preciso en el 100% de los casos, entonces existe un pequeño riesgo de que los esfuerzos de la organizacion no lleguen a satisfacer el ODS de manera correcta.|
 # 6. Trabajo en equipo:
